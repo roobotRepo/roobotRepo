@@ -24,4 +24,8 @@ public interface GtfsRealtimeProvider {
   public FeedMessage getVehiclePositions();
 
   public FeedMessage getAlerts();
+  
+  public void addGtfsRealtimeListener(GtfsRealtimeListener listener);
+  
+  public void removeGtfsRealtimeListener(GtfsRealtimeListener listener);
 }
